@@ -1,0 +1,5 @@
+Sender und Filme laufen nach einem App-Wechsel weiter
+Mehr Geduld, wenn das WLAN kurz weg ist
+---
+Uygulama değiştirince yayın kaldığı yerden devam eder
+Wi-Fi kısa süre kesilince yeniden bağlanır
