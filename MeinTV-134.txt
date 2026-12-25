@@ -1,0 +1,7 @@
+Gruppen und Titel auch von Z bis A
+Vom Start aus durch alle Favoriten schalten
+Ausgeblendetes einzeln zurückholen
+---
+Gruplar ve başlıklar Z'den A'ya da sıralanır
+Ana sayfadan tüm favoriler arasında geçiş
+Gizlenenleri tek tek geri getir
