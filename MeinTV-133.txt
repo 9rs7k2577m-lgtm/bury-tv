@@ -1,0 +1,7 @@
+Playlist und Programm bleiben von selbst aktuell
+Favoriten bleiben auch bei neuen Zugangsdaten
+Suche findet auch ohne ş, ı, ü und ö
+---
+Liste ve yayın akışı kendiliğinden güncel kalır
+Yeni şifreyle de favoriler kaybolmaz
+Arama ş, ı, ü ve ö olmadan da bulur
