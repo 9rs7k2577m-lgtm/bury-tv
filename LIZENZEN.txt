@@ -1,0 +1,7 @@
+Bury TV verwendet FFmpeg (https://ffmpeg.org), lizenziert unter der GNU LGPL Version 2.1 oder neuer:
+https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+Unveraenderter Quellcode: https://github.com/FFmpeg/FFmpeg/tree/573f2b81ebd97da81def2ba762e81b0328547004
+Nur Tondecoder: mp3 (auch MP2), ac3, eac3, dca, truehd, mlp, aac
+
+Dazu das Modul decoder_ffmpeg aus AndroidX Media3 1.9.0, Apache-Lizenz 2.0:
+https://github.com/androidx/media/tree/1.9.0/libraries/decoder_ffmpeg
