@@ -1,0 +1,7 @@
+Hängende Sender verbinden sich von selbst neu
+Bei Störung: andere Fassung des Senders wählen
+Überschriften in den Gruppen sind weg
+---
+Takılan kanallar kendiliğinden yeniden bağlanır
+Sorun olursa kanalın başka sürümünü seç
+Gruplardaki başlık satırları kaldırıldı
