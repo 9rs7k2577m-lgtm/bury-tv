@@ -1,0 +1,5 @@
+Serien: Intro überspringen mit OK, ab der dritten Folge
+Am Ende einer Folge: Knopf für die nächste Folge
+---
+Diziler: Jeneriği OK ile atla, üçüncü bölümden itibaren
+Bölüm sonunda: Sonraki bölüm düğmesi
